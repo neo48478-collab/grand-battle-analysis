@@ -1,4 +1,4 @@
-const CACHE_NAME = 'grand-battle-shell-v2'
+const CACHE_NAME = 'grand-battle-shell-v3'
 const APP_SHELL = ['./', './manifest.webmanifest', './app-icon-192.png', './app-icon.svg']
 
 self.addEventListener('install', (event) => {

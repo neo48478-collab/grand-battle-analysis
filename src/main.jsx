@@ -3,8 +3,75 @@ import { createRoot } from 'react-dom/client'
 import { Capacitor } from '@capacitor/core'
 import './styles.css'
 
+const APP_VERSION = 'v1.1.0'
 const remoteDataUrl = 'https://neo48478-collab.github.io/grand-battle-analysis/data/latest.json'
+const upstreamApiBase = 'https://api.mentemori.icu'
 const worldStorageKey = 'grand-battle:last-world-id:v1'
+
+async function requestUpstream(path) {
+  const response = await fetch(`${upstreamApiBase}/${path}`, { cache: 'no-store' })
+  if (!response.ok) throw new Error(`Upstream request failed: ${response.status}`)
+  return response.json()
+}
+
+// 「最新データを確認」で、選んでいるグループの4ワールドを元データのAPIから直接取り直す。
+// 並べ方は collector/index.mjs と同じ（グループ内の上位48ギルド、メンバーは戦力順）。
+// レジェンドリーグ編成は自動収集のデータから名前で引き継ぐ。
+async function fetchLiveGroup(group) {
+  const worldNumbers = group.worlds.map((world) => Number(String(world.id).replace('world-', ''))).filter(Number.isFinite)
+  const previousParty = new Map()
+  for (const world of group.worlds) {
+    for (const guild of world.guilds ?? []) {
+      for (const member of guild.members ?? []) {
+        if (member.party) previousParty.set(`${world.id}|${member.name}`, member.party)
+      }
+    }
+  }
+  const worldPayloads = await Promise.all(worldNumbers.map(async (worldId) => {
+    const [guildPayload, playerPayload] = await Promise.all([
+      requestUpstream(`${worldId}/guild_ranking/latest`),
+      requestUpstream(`${worldId}/player_ranking/latest`),
+    ])
+    const info = playerPayload?.data?.player_info ?? {}
+    const membersByGuild = new Map()
+    for (const player of playerPayload?.data?.rankings?.bp ?? []) {
+      const member = { ...player, ...(info[player.id] ?? {}) }
+      if (!member.guild_id) continue
+      const list = membersByGuild.get(String(member.guild_id)) ?? []
+      list.push(member)
+      membersByGuild.set(String(member.guild_id), list)
+    }
+    return { worldId, guildRanking: guildPayload?.data?.rankings?.bp ?? [], membersByGuild }
+  }))
+  const byWorld = new Map(worldPayloads.map((item) => [item.worldId, item]))
+  const candidates = worldPayloads
+    .flatMap((item) => item.guildRanking.map((guild) => ({ ...guild, worldId: item.worldId })))
+    .sort((a, b) => b.bp - a.bp)
+    .slice(0, 48)
+    .map((guild, index) => ({ ...guild, rank: index + 1 }))
+  if (candidates.length === 0) throw new Error('Upstream returned no guilds.')
+  const guildsByWorld = new Map()
+  for (const guild of candidates) {
+    const worldKey = `world-${guild.worldId}`
+    const members = [...(byWorld.get(guild.worldId)?.membersByGuild.get(String(guild.id)) ?? [])]
+      .sort((a, b) => b.bp - a.bp)
+      .map((member, index) => ({
+        rank: index + 1,
+        name: member.name,
+        power: member.bp,
+        role: member.guild_position === 1 ? 'ギルドマスター' : 'ギルド',
+        status: 'unknown',
+        party: previousParty.get(`${worldKey}|${member.name}`) ?? null,
+      }))
+    const list = guildsByWorld.get(worldKey) ?? []
+    list.push({ id: `${guild.worldId}-${guild.id}`, name: guild.name, rank: guild.rank, power: guild.bp, members })
+    guildsByWorld.set(worldKey, list)
+  }
+  return {
+    ...group,
+    worlds: group.worlds.map((world) => ({ ...world, guilds: (guildsByWorld.get(world.id) ?? []).sort((a, b) => a.rank - b.rank) })),
+  }
+}
 
 function readSavedWorldId() {
   try {
@@ -331,6 +398,10 @@ function App() {
   const [dataUpdatedAt, setDataUpdatedAt] = useState(null)
   const [isRefreshing, setIsRefreshing] = useState(false)
   const loadedSnapshotRef = useRef(null)
+  const groupsRef = useRef(initialGroups)
+  const worldIdRef = useRef('')
+  const liveUpdatedAtRef = useRef(null)
+  const [liveNote, setLiveNote] = useState('')
   const [worldId, setWorldId] = useState(() => demoMode ? initialGroups[0]?.worlds?.[0]?.id ?? '' : readSavedWorldId())
   const [classId, setClassId] = useState(guildClasses[0].id)
   const [memberQuery, setMemberQuery] = useState('')
@@ -354,7 +425,8 @@ function App() {
       if (!Array.isArray(payload?.groups) || payload.groups.length === 0) return
 
       const snapshotKey = payload.updatedAt ?? JSON.stringify(payload.groups.map((group) => group.id))
-      if (loadedSnapshotRef.current !== snapshotKey) {
+      const snapshotIsOlderThanLive = liveUpdatedAtRef.current && payload.updatedAt && new Date(payload.updatedAt) <= new Date(liveUpdatedAtRef.current)
+      if (loadedSnapshotRef.current !== snapshotKey && !snapshotIsOlderThanLive) {
         const nextGroups = payload.groups.map((group) => ({
           ...group,
           worlds: [...group.worlds].sort((left, right) => Number(left.label.slice(1)) - Number(right.label.slice(1))),
@@ -363,22 +435,52 @@ function App() {
         const firstWorld = nextWorlds[0]
         if (!firstWorld) return
         setGroups(nextGroups)
+        groupsRef.current = nextGroups
         setWorldId((current) => {
           const nextWorldId = nextWorlds.some((world) => world.id === current) ? current : firstWorld.id
           saveWorldId(nextWorldId)
+          worldIdRef.current = nextWorldId
           return nextWorldId
         })
         setSelectedGuildId((current) => nextWorlds.some((world) => world.guilds.some((guild) => guild.id === current)) ? current : firstWorld.guilds?.[0]?.id ?? '')
         loadedSnapshotRef.current = snapshotKey
+        liveUpdatedAtRef.current = null
+        setDataStatus('upstream')
+        setDataUpdatedAt(payload.updatedAt ?? null)
+      } else if (!liveUpdatedAtRef.current) {
+        setDataStatus('upstream')
+        setDataUpdatedAt(payload.updatedAt ?? null)
       }
-      setDataStatus('upstream')
-      setDataUpdatedAt(payload.updatedAt ?? null)
+
+      if (force) {
+        const currentGroups = groupsRef.current
+        const currentWorldId = worldIdRef.current
+        const targetGroup = currentGroups.find((group) => group.worlds.some((world) => world.id === currentWorldId)) ?? currentGroups[0]
+        if (targetGroup) {
+          try {
+            const liveGroup = await fetchLiveGroup(targetGroup)
+            const merged = currentGroups.map((group) => group.id === liveGroup.id ? liveGroup : group)
+            const fetchedAt = new Date().toISOString()
+            setGroups(merged)
+            groupsRef.current = merged
+            liveUpdatedAtRef.current = fetchedAt
+            setDataStatus('live')
+            setDataUpdatedAt(fetchedAt)
+            setLiveNote(`${targetGroup.label} を元データから取り直しました`)
+          } catch {
+            setLiveNote('元データにつながらなかったため、自動収集のデータを表示しています')
+          }
+        }
+      }
     } catch {
       // Keep the most recent valid snapshot on temporary network failures.
     } finally {
       if (force) setIsRefreshing(false)
     }
   }, [demoMode])
+
+  useEffect(() => { worldIdRef.current = worldId }, [worldId])
+  useEffect(() => { groupsRef.current = groups }, [groups])
 
   useEffect(() => {
     if (demoMode) return undefined
@@ -436,7 +538,7 @@ function App() {
             <h1>グランドバトル用戦力分析</h1>
           </div>
         </div>
-        <div className="topbar-meta"><div className="update-stamp"><span>最終更新</span><strong>{updatedLabel}</strong></div><div className="connection-pill"><span className="status-dot" /><span className="server-name">{dataStatus === 'upstream' ? 'JP / 上流データ' : dataStatus === 'demo' ? 'JP / サンプル表示' : 'JP / 接続待ち'}</span></div></div>
+        <div className="topbar-meta"><div className="update-stamp"><span>最終更新</span><strong>{updatedLabel}</strong></div><div className="connection-pill"><span className="status-dot" /><span className="server-name">{dataStatus === 'live' ? 'JP / 元データから直接' : dataStatus === 'upstream' ? 'JP / 上流データ' : dataStatus === 'demo' ? 'JP / サンプル表示' : 'JP / 接続待ち'}</span></div></div>
       </header>
 
       <main className="content">
@@ -449,6 +551,7 @@ function App() {
           </div>
           <button className="ghost-button" type="button" onClick={() => refreshData({ force: true })} disabled={isRefreshing}><Icon name="refresh" size={16} />{isRefreshing ? '更新確認中' : '最新データを確認'}</button>
         </section>
+        {liveNote ? <p className="live-note" role="status">{liveNote}</p> : null}
 
         <section className="selector-card" aria-label="検索条件">
           <div className="selector-step">
@@ -498,7 +601,7 @@ function App() {
 
         <section className="data-note"><div className="note-icon"><Icon name="shield" size={18} /></div><div><strong>データ接続について</strong><p>{dataStatus === 'upstream' ? `運営確認済みの上流データを表示しています。${dataUpdatedAt ? `更新: ${new Date(dataUpdatedAt).toLocaleString('ja-JP')}` : ''}` : dataStatus === 'demo' ? '画面確認用のサンプル表示です。通常起動では実データ接続待ちとして表示します。' : '公式上流データの接続待ちです。接続後に実際のワールドとギルドのみ表示します。'}</p></div><span className="note-label">{dataStatus === 'upstream' ? 'UPSTREAM LIVE' : dataStatus === 'demo' ? 'DEMO MODE' : 'UPSTREAM PENDING'}</span></section>
       </main>
-      <footer className="footer"><span>グランドバトル用戦力分析</span><span>JP / 日本サーバー</span></footer>
+      <footer className="footer"><span>グランドバトル用戦力分析</span><span>JP / 日本サーバー</span><span className="app-version">{APP_VERSION}</span></footer>
     </div>
   )
 }
