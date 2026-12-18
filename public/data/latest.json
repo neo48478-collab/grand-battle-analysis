@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "authorized-upstream-api",
-  "updatedAt": "2026-12-17T23:15:10.549Z",
+  "updatedAt": "2026-12-18T03:02:08.117Z",
   "groups": [
     {
       "id": "group-226",
@@ -179,16 +179,8 @@
                 },
                 {
                   "rank": 8,
-                  "name": "みんみ",
-                  "power": 1155218029,
-                  "role": "ギルド",
-                  "status": "unknown",
-                  "party": null
-                },
-                {
-                  "rank": 9,
                   "name": "pon",
-                  "power": 1154865811,
+                  "power": 1155409399,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -218,6 +210,14 @@
                       "level": 681
                     }
                   ]
+                },
+                {
+                  "rank": 9,
+                  "name": "みんみ",
+                  "power": 1155218029,
+                  "role": "ギルド",
+                  "status": "unknown",
+                  "party": null
                 },
                 {
                   "rank": 10,
@@ -1632,7 +1632,7 @@
                 {
                   "rank": 4,
                   "name": "のえる",
-                  "power": 922677522,
+                  "power": 923840597,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -1792,7 +1792,7 @@
                 {
                   "rank": 3,
                   "name": "アルト",
-                  "power": 667540517,
+                  "power": 667559679,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -2729,7 +2729,7 @@
                 {
                   "rank": 1,
                   "name": "27",
-                  "power": 537972873,
+                  "power": 537991614,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -3563,7 +3563,7 @@
                 {
                   "rank": 4,
                   "name": "唐紅の蛙　せちゅこ",
-                  "power": 494034263,
+                  "power": 494037263,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -3904,7 +3904,7 @@
                 {
                   "rank": 14,
                   "name": "あいむ",
-                  "power": 544129827,
+                  "power": 544132827,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -4288,7 +4288,7 @@
                 {
                   "rank": 2,
                   "name": "えと",
-                  "power": 759928089,
+                  "power": 759954430,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -4322,7 +4322,7 @@
                 {
                   "rank": 3,
                   "name": "お　に　ぎ　り　",
-                  "power": 668808627,
+                  "power": 668827749,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -6398,7 +6398,7 @@
                 {
                   "rank": 5,
                   "name": "スターマイン",
-                  "power": 1025596663,
+                  "power": 1025676135,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -8946,7 +8946,7 @@
                   "rank": 1,
                   "name": "クラウザー",
                   "power": 552707337,
-                  "role": "ギルドマスター",
+                  "role": "ギルド",
                   "status": "unknown",
                   "party": null
                 }
@@ -9164,7 +9164,7 @@
                 {
                   "rank": 4,
                   "name": "にけや",
-                  "power": 1574658289,
+                  "power": 1574722390,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -9365,24 +9365,8 @@
                 },
                 {
                   "rank": 13,
-                  "name": "すぎとし",
-                  "power": 759422015,
-                  "role": "ギルド",
-                  "status": "unknown",
-                  "party": null
-                },
-                {
-                  "rank": 14,
-                  "name": "町田",
-                  "power": 753061581,
-                  "role": "ギルド",
-                  "status": "unknown",
-                  "party": null
-                },
-                {
-                  "rank": 15,
                   "name": "シオン",
-                  "power": 749209357,
+                  "power": 763926472,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -9412,6 +9396,22 @@
                       "level": 535
                     }
                   ]
+                },
+                {
+                  "rank": 14,
+                  "name": "すぎとし",
+                  "power": 759422015,
+                  "role": "ギルド",
+                  "status": "unknown",
+                  "party": null
+                },
+                {
+                  "rank": 15,
+                  "name": "町田",
+                  "power": 753061581,
+                  "role": "ギルド",
+                  "status": "unknown",
+                  "party": null
                 },
                 {
                   "rank": 16,
@@ -9940,7 +9940,7 @@
                 {
                   "rank": 6,
                   "name": "東堂東",
-                  "power": 751365758,
+                  "power": 751727277,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -10997,7 +10997,7 @@
                 {
                   "rank": 2,
                   "name": "透夜",
-                  "power": 538703507,
+                  "power": 538706393,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -11289,7 +11289,7 @@
                 {
                   "rank": 12,
                   "name": "暇つぶし",
-                  "power": 742177704,
+                  "power": 742196741,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -11339,7 +11339,7 @@
                 {
                   "rank": 15,
                   "name": "いれあ",
-                  "power": 633802275,
+                  "power": 633820670,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -11371,7 +11371,7 @@
                 {
                   "rank": 19,
                   "name": "こぺたろ",
-                  "power": 537698088,
+                  "power": 537715323,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -11865,7 +11865,7 @@
                 {
                   "rank": 9,
                   "name": "まぁる",
-                  "power": 616575826,
+                  "power": 616591018,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -12067,7 +12067,7 @@
                 {
                   "rank": 4,
                   "name": "くるお",
-                  "power": 899748976,
+                  "power": 899808327,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -12537,7 +12537,7 @@
                 {
                   "rank": 1,
                   "name": "なおぼぉ",
-                  "power": 747074122,
+                  "power": 747091595,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -14556,7 +14556,7 @@
                 {
                   "rank": 9,
                   "name": "みっく",
-                  "power": 672598045,
+                  "power": 672670851,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -18192,7 +18192,7 @@
                 {
                   "rank": 2,
                   "name": "ほしくずぅ",
-                  "power": 516877620,
+                  "power": 516896897,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -18463,7 +18463,7 @@
                 {
                   "rank": 9,
                   "name": "クライン",
-                  "power": 634633286,
+                  "power": 634634786,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -18823,7 +18823,7 @@
                 {
                   "rank": 13,
                   "name": "Joker King",
-                  "power": 556569590,
+                  "power": 558199624,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -18947,7 +18947,7 @@
                 {
                   "rank": 1,
                   "name": "コミリア",
-                  "power": 1398993309,
+                  "power": 1399013242,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -20237,7 +20237,7 @@
                 {
                   "rank": 3,
                   "name": "イチロー",
-                  "power": 1954486489,
+                  "power": 1954548783,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -20471,7 +20471,7 @@
                 {
                   "rank": 16,
                   "name": "狐月ゆう",
-                  "power": 640220424,
+                  "power": 640239282,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -21809,7 +21809,7 @@
                 {
                   "rank": 5,
                   "name": "✿ウォッカ✿",
-                  "power": 492593733,
+                  "power": 493394209,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -22575,7 +22575,7 @@
                 {
                   "rank": 2,
                   "name": "毎日骨太",
-                  "power": 449074124,
+                  "power": 449127582,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -24411,7 +24411,7 @@
                 {
                   "rank": 2,
                   "name": "あるか",
-                  "power": 530413590,
+                  "power": 530431075,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -24667,7 +24667,7 @@
                 {
                   "rank": 7,
                   "name": "りおぺん",
-                  "power": 1268142964,
+                  "power": 1272104696,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -25035,7 +25035,7 @@
                 {
                   "rank": 8,
                   "name": "むぎもあい",
-                  "power": 990265029,
+                  "power": 990361101,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -26576,7 +26576,7 @@
                 {
                   "rank": 5,
                   "name": "葬送のZBAT參上",
-                  "power": 946704822,
+                  "power": 947405222,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -27287,7 +27287,7 @@
                 {
                   "rank": 3,
                   "name": "ちくちく",
-                  "power": 1693266715,
+                  "power": 1693269715,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -27745,7 +27745,7 @@
                 {
                   "rank": 18,
                   "name": "ごま塩(特選)",
-                  "power": 515753907,
+                  "power": 517064677,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -28408,7 +28408,7 @@
                 {
                   "rank": 4,
                   "name": "たっくん",
-                  "power": 756882022,
+                  "power": 757121590,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -28616,7 +28616,7 @@
                 {
                   "rank": 1,
                   "name": "メディウム",
-                  "power": 754573130,
+                  "power": 762854466,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -31320,7 +31320,7 @@
                 {
                   "rank": 8,
                   "name": "こ↑こ↓ろ",
-                  "power": 591616528,
+                  "power": 591691388,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -31833,7 +31833,7 @@
                 {
                   "rank": 6,
                   "name": "たじさん",
-                  "power": 948371531,
+                  "power": 948405731,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -32111,7 +32111,7 @@
                 {
                   "rank": 3,
                   "name": "ゆさくろ",
-                  "power": 989947325,
+                  "power": 990389643,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -33651,7 +33651,7 @@
                 {
                   "rank": 10,
                   "name": "はなび",
-                  "power": 595068590,
+                  "power": 595125270,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -34521,7 +34521,7 @@
                 {
                   "rank": 4,
                   "name": "ぴぴにゃー",
-                  "power": 623894313,
+                  "power": 624017173,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -34961,7 +34961,7 @@
                 {
                   "rank": 5,
                   "name": "ぽるん",
-                  "power": 454346863,
+                  "power": 454384440,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -35275,7 +35275,7 @@
                 {
                   "rank": 5,
                   "name": "♬ゆ♬",
-                  "power": 619489452,
+                  "power": 619506109,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -35625,7 +35625,7 @@
                 {
                   "rank": 7,
                   "name": "RIKO12",
-                  "power": 495976369,
+                  "power": 495983928,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -36269,7 +36269,7 @@
                 {
                   "rank": 12,
                   "name": "ギルガメッシュ",
-                  "power": 714505514,
+                  "power": 714505769,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -37095,7 +37095,7 @@
                 {
                   "rank": 9,
                   "name": "にも",
-                  "power": 664434098,
+                  "power": 664437098,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -39989,7 +39989,7 @@
                 {
                   "rank": 7,
                   "name": "レイ",
-                  "power": 537527774,
+                  "power": 537658825,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -40320,7 +40320,7 @@
                 {
                   "rank": 2,
                   "name": "らすと",
-                  "power": 2102210969,
+                  "power": 2102278838,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -40968,7 +40968,7 @@
                 {
                   "rank": 14,
                   "name": "にわか",
-                  "power": 554747986,
+                  "power": 555727420,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -41150,7 +41150,7 @@
                 {
                   "rank": 6,
                   "name": "光葉",
-                  "power": 496136650,
+                  "power": 496198931,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -41262,7 +41262,7 @@
                 {
                   "rank": 4,
                   "name": "あーく大佐",
-                  "power": 718388192,
+                  "power": 718595807,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -42786,7 +42786,7 @@
                 {
                   "rank": 1,
                   "name": "ジュリアン",
-                  "power": 1079575284,
+                  "power": 1079662707,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -42884,7 +42884,7 @@
                 {
                   "rank": 1,
                   "name": "源",
-                  "power": 664139608,
+                  "power": 664158013,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -43236,7 +43236,7 @@
                 {
                   "rank": 11,
                   "name": "なぬん",
-                  "power": 641756093,
+                  "power": 641785143,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -43668,7 +43668,7 @@
                 {
                   "rank": 1,
                   "name": "miminahoa",
-                  "power": 881906976,
+                  "power": 881907726,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -43718,7 +43718,7 @@
                 {
                   "rank": 1,
                   "name": "おぢさんず11なぁ",
-                  "power": 601602370,
+                  "power": 601869708,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -45559,7 +45559,7 @@
                 {
                   "rank": 3,
                   "name": "無課金おぢさん",
-                  "power": 852108006,
+                  "power": 852110967,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -45954,6 +45954,14 @@
                 },
                 {
                   "rank": 9,
+                  "name": "つくしちゃん♡",
+                  "power": 478037467,
+                  "role": "ギルド",
+                  "status": "unknown",
+                  "party": null
+                },
+                {
+                  "rank": 10,
                   "name": "たら",
                   "power": 470750506,
                   "role": "ギルド",
@@ -45961,17 +45969,9 @@
                   "party": null
                 },
                 {
-                  "rank": 10,
+                  "rank": 11,
                   "name": "シロ",
                   "power": 469826860,
-                  "role": "ギルド",
-                  "status": "unknown",
-                  "party": null
-                },
-                {
-                  "rank": 11,
-                  "name": "つくしちゃん♡",
-                  "power": 463769548,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -46870,7 +46870,7 @@
                 {
                   "rank": 9,
                   "name": "Tatiana",
-                  "power": 561820396,
+                  "power": 564956059,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -48789,7 +48789,7 @@
                 {
                   "rank": 3,
                   "name": "マリフィーオ",
-                  "power": 942418932,
+                  "power": 942436542,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -49079,7 +49079,7 @@
                 {
                   "rank": 4,
                   "name": "くらのすけ",
-                  "power": 471155188,
+                  "power": 471209157,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -49137,7 +49137,7 @@
                 {
                   "rank": 3,
                   "name": "たけちゃん",
-                  "power": 469151958,
+                  "power": 470094454,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -49730,16 +49730,16 @@
                 },
                 {
                   "rank": 7,
-                  "name": "ノイン",
-                  "power": 568057314,
+                  "name": "由乃",
+                  "power": 568299581,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
                 },
                 {
                   "rank": 8,
-                  "name": "由乃",
-                  "power": 567760921,
+                  "name": "ノイン",
+                  "power": 568057314,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -50393,7 +50393,7 @@
                 {
                   "rank": 5,
                   "name": "鶏そぼろ",
-                  "power": 924262786,
+                  "power": 924265786,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -51515,7 +51515,7 @@
                 {
                   "rank": 4,
                   "name": "フレア",
-                  "power": 527398666,
+                  "power": 527417202,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -51923,7 +51923,7 @@
                 {
                   "rank": 1,
                   "name": "お師ぴ",
-                  "power": 1387052436,
+                  "power": 1387112536,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -52845,7 +52845,7 @@
                 {
                   "rank": 2,
                   "name": "サラ",
-                  "power": 701189500,
+                  "power": 701245302,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -55240,7 +55240,7 @@
                 {
                   "rank": 6,
                   "name": "自由の翼",
-                  "power": 610899318,
+                  "power": 610936163,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -55430,7 +55430,7 @@
                 {
                   "rank": 1,
                   "name": "オカティン",
-                  "power": 1259562451,
+                  "power": 1340885803,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -55559,7 +55559,7 @@
                 {
                   "rank": 1,
                   "name": "猪狩陽",
-                  "power": 1334083422,
+                  "power": 1334102343,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -56595,7 +56595,7 @@
                 {
                   "rank": 5,
                   "name": "もんもん",
-                  "power": 883045475,
+                  "power": 883060976,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -56999,7 +56999,7 @@
                 {
                   "rank": 9,
                   "name": "Brave",
-                  "power": 696657107,
+                  "power": 696676215,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -59101,7 +59101,7 @@
                 {
                   "rank": 3,
                   "name": "abc",
-                  "power": 700784228,
+                  "power": 700804045,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -59900,7 +59900,7 @@
                 {
                   "rank": 6,
                   "name": "りぃてゃ",
-                  "power": 619808119,
+                  "power": 619830557,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -60105,7 +60105,7 @@
                 {
                   "rank": 2,
                   "name": "フレア",
-                  "power": 546522746,
+                  "power": 546541306,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -60962,7 +60962,7 @@
                 {
                   "rank": 2,
                   "name": "メルトニックフィズ",
-                  "power": 764437534,
+                  "power": 764457217,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -61198,7 +61198,7 @@
                 {
                   "rank": 5,
                   "name": "六魔将軍★しんまる",
-                  "power": 959580680,
+                  "power": 959600794,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -61582,7 +61582,7 @@
                 {
                   "rank": 4,
                   "name": "赤ドン",
-                  "power": 533755188,
+                  "power": 533771128,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -62326,7 +62326,7 @@
                 {
                   "rank": 3,
                   "name": "アルテ・バジャック",
-                  "power": 1063793106,
+                  "power": 1064438270,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -64139,7 +64139,7 @@
                 {
                   "rank": 15,
                   "name": "チャック",
-                  "power": 547859696,
+                  "power": 548033723,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -65360,7 +65360,7 @@
                 {
                   "rank": 2,
                   "name": "꒰ঌ琥珀໒꒱",
-                  "power": 602984593,
+                  "power": 602988443,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -65444,7 +65444,7 @@
                 {
                   "rank": 2,
                   "name": "︎シスイ",
-                  "power": 655903088,
+                  "power": 655904297,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -65532,7 +65532,7 @@
                 {
                   "rank": 2,
                   "name": "ている",
-                  "power": 538265449,
+                  "power": 538490246,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -66026,7 +66026,7 @@
                 {
                   "rank": 2,
                   "name": "まきを",
-                  "power": 1111420744,
+                  "power": 1170357784,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -67332,7 +67332,7 @@
                 {
                   "rank": 1,
                   "name": "もも",
-                  "power": 667186074,
+                  "power": 667669359,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -68146,7 +68146,7 @@
                 {
                   "rank": 2,
                   "name": "十う三う不き塔",
-                  "power": 877070204,
+                  "power": 877128904,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -68320,7 +68320,7 @@
                 {
                   "rank": 2,
                   "name": "New Prayer",
-                  "power": 645426017,
+                  "power": 645681150,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -68425,7 +68425,7 @@
                 {
                   "rank": 1,
                   "name": "でぃでぃえ",
-                  "power": 1454787089,
+                  "power": 1454910692,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -69340,7 +69340,7 @@
                 {
                   "rank": 1,
                   "name": "u_minetch<",
-                  "power": 540165425,
+                  "power": 540184567,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -69403,7 +69403,7 @@
                 {
                   "rank": 2,
                   "name": "もっちゅりの",
-                  "power": 1844133787,
+                  "power": 1868966778,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -69437,7 +69437,7 @@
                 {
                   "rank": 3,
                   "name": "Mildcat",
-                  "power": 1764872019,
+                  "power": 1765109259,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -70203,7 +70203,7 @@
                 {
                   "rank": 4,
                   "name": "イフリート",
-                  "power": 577431608,
+                  "power": 577571296,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -70369,7 +70369,7 @@
                 {
                   "rank": 4,
                   "name": "ナナチ",
-                  "power": 1130554491,
+                  "power": 1130573158,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -71287,7 +71287,7 @@
                 {
                   "rank": 9,
                   "name": "ぽたく",
-                  "power": 445914892,
+                  "power": 445936186,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -71295,7 +71295,7 @@
                 {
                   "rank": 10,
                   "name": "まーちん",
-                  "power": 435198254,
+                  "power": 435464230,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -72361,7 +72361,7 @@
                 {
                   "rank": 2,
                   "name": "メメ",
-                  "power": 1000047921,
+                  "power": 1007384196,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -74466,7 +74466,7 @@
                 {
                   "rank": 2,
                   "name": "シャル",
-                  "power": 586766403,
+                  "power": 587383776,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -74688,7 +74688,7 @@
                 {
                   "rank": 7,
                   "name": "いも",
-                  "power": 688248400,
+                  "power": 688251400,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -75669,7 +75669,7 @@
                 {
                   "rank": 4,
                   "name": "るい",
-                  "power": 922381137,
+                  "power": 922396567,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -76512,7 +76512,7 @@
                 {
                   "rank": 10,
                   "name": "えびふらいのしっぽ",
-                  "power": 521383258,
+                  "power": 522840143,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -77106,7 +77106,7 @@
                 {
                   "rank": 1,
                   "name": "びよんど",
-                  "power": 1059675023,
+                  "power": 1059694590,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -77518,7 +77518,7 @@
                 {
                   "rank": 11,
                   "name": "たけとんぼ",
-                  "power": 988482617,
+                  "power": 988542783,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -78387,7 +78387,7 @@
                 {
                   "rank": 12,
                   "name": "なかじー",
-                  "power": 515831800,
+                  "power": 515919851,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -80669,7 +80669,7 @@
                 {
                   "rank": 6,
                   "name": "まめ",
-                  "power": 524421327,
+                  "power": 524440305,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -80858,7 +80858,7 @@
                 {
                   "rank": 2,
                   "name": "Crie",
-                  "power": 554415970,
+                  "power": 554470408,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -81063,7 +81063,7 @@
                 {
                   "rank": 6,
                   "name": "シド",
-                  "power": 475265796,
+                  "power": 475367058,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -81187,7 +81187,7 @@
                 {
                   "rank": 15,
                   "name": "マーモットだいすき",
-                  "power": 439747348,
+                  "power": 439765601,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -82221,7 +82221,7 @@
                 {
                   "rank": 3,
                   "name": "Lalue",
-                  "power": 844571145,
+                  "power": 844807844,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -83074,7 +83074,7 @@
                 {
                   "rank": 18,
                   "name": "【浮気の神】ドシタン",
-                  "power": 567498779,
+                  "power": 567561877,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -84000,7 +84000,7 @@
                 {
                   "rank": 4,
                   "name": "ポテトリア",
-                  "power": 564923798,
+                  "power": 564942775,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -84240,7 +84240,7 @@
                 {
                   "rank": 4,
                   "name": "圧倒的ღ宜保ラヴ子",
-                  "power": 571037770,
+                  "power": 571056276,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -84496,7 +84496,7 @@
                 {
                   "rank": 5,
                   "name": "歩き巫女",
-                  "power": 764805589,
+                  "power": 764824715,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -85970,7 +85970,7 @@
                 {
                   "rank": 1,
                   "name": "あんびぴの肆番隊隊長",
-                  "power": 2820960974,
+                  "power": 2824028569,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -86488,7 +86488,7 @@
                 {
                   "rank": 5,
                   "name": "TAMA MIKAN",
-                  "power": 578334232,
+                  "power": 578362347,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -87505,7 +87505,7 @@
                 {
                   "rank": 1,
                   "name": "星瀬ゆいなテツコ",
-                  "power": 3352495431,
+                  "power": 3353822439,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -87751,7 +87751,7 @@
                 {
                   "rank": 9,
                   "name": "fullmoon",
-                  "power": 695612411,
+                  "power": 702455120,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -88214,7 +88214,7 @@
                 {
                   "rank": 1,
                   "name": "ごっちゃま",
-                  "power": 608816052,
+                  "power": 609355646,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -89602,7 +89602,7 @@
                 {
                   "rank": 1,
                   "name": "御使ฅ寅之助ฅ㌨",
-                  "power": 1351082376,
+                  "power": 1351102046,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -90651,7 +90651,7 @@
                 {
                   "rank": 3,
                   "name": "すぐちゃん",
-                  "power": 672713052,
+                  "power": 673589740,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -91146,7 +91146,7 @@
                 {
                   "rank": 3,
                   "name": "ユマ・レオンハート",
-                  "power": 1008477539,
+                  "power": 1008497403,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -91356,7 +91356,7 @@
                 {
                   "rank": 13,
                   "name": "ミヤイーツは届かない",
-                  "power": 570751071,
+                  "power": 570889403,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -92296,7 +92296,7 @@
                 {
                   "rank": 1,
                   "name": "プラヴダ",
-                  "power": 2342398286,
+                  "power": 2342407286,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -93192,7 +93192,7 @@
                 {
                   "rank": 13,
                   "name": "紺絶",
-                  "power": 473371010,
+                  "power": 473604248,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -94389,7 +94389,7 @@
                 {
                   "rank": 6,
                   "name": "あるく",
-                  "power": 833036441,
+                  "power": 833052426,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -94447,7 +94447,7 @@
                 {
                   "rank": 2,
                   "name": "ノア♡クレキュート♡",
-                  "power": 1083803008,
+                  "power": 1084581044,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -95035,7 +95035,7 @@
                 {
                   "rank": 9,
                   "name": "そにゃ",
-                  "power": 804003025,
+                  "power": 804006025,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -95161,7 +95161,7 @@
                 {
                   "rank": 3,
                   "name": "リシェル",
-                  "power": 1383917866,
+                  "power": 1384732733,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -95429,7 +95429,7 @@
                 {
                   "rank": 4,
                   "name": "カリン",
-                  "power": 953600329,
+                  "power": 953619688,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -95437,7 +95437,7 @@
                 {
                   "rank": 5,
                   "name": "ケモナード",
-                  "power": 872971478,
+                  "power": 872974478,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -96231,7 +96231,7 @@
                 {
                   "rank": 3,
                   "name": "福々猫",
-                  "power": 688412085,
+                  "power": 688429811,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -96609,7 +96609,7 @@
                 {
                   "rank": 1,
                   "name": "シンプル",
-                  "power": 2197198258,
+                  "power": 2197263337,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -96745,7 +96745,7 @@
                 {
                   "rank": 5,
                   "name": "229",
-                  "power": 711180494,
+                  "power": 711235901,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -97147,7 +97147,7 @@
                 {
                   "rank": 4,
                   "name": "レオパパ♡",
-                  "power": 876911461,
+                  "power": 876912532,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -98227,7 +98227,7 @@
                 {
                   "rank": 1,
                   "name": "ロイド",
-                  "power": 832493208,
+                  "power": 833161366,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -98599,16 +98599,8 @@
                 },
                 {
                   "rank": 7,
-                  "name": "ゆすら",
-                  "power": 720560118,
-                  "role": "ギルド",
-                  "status": "unknown",
-                  "party": null
-                },
-                {
-                  "rank": 8,
                   "name": "ちわわ",
-                  "power": 710557242,
+                  "power": 721740555,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -98638,6 +98630,14 @@
                       "level": 541
                     }
                   ]
+                },
+                {
+                  "rank": 8,
+                  "name": "ゆすら",
+                  "power": 720560118,
+                  "role": "ギルド",
+                  "status": "unknown",
+                  "party": null
                 },
                 {
                   "rank": 9,
@@ -99384,7 +99384,7 @@
                 {
                   "rank": 2,
                   "name": "クズマ",
-                  "power": 985059993,
+                  "power": 985170790,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -101717,7 +101717,7 @@
                 {
                   "rank": 5,
                   "name": "タシカ",
-                  "power": 462976561,
+                  "power": 462988934,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -102112,7 +102112,7 @@
                 {
                   "rank": 6,
                   "name": "ARIA",
-                  "power": 505068025,
+                  "power": 505072885,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -102228,7 +102228,7 @@
                 {
                   "rank": 1,
                   "name": "ユヅカ",
-                  "power": 813006705,
+                  "power": 813063588,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -102905,7 +102905,7 @@
                 {
                   "rank": 6,
                   "name": "明宝ハムおすすめb",
-                  "power": 745084888,
+                  "power": 745100317,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -102921,7 +102921,7 @@
                 {
                   "rank": 8,
                   "name": "ユキ",
-                  "power": 696349718,
+                  "power": 696350747,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -103242,7 +103242,7 @@
                 {
                   "rank": 4,
                   "name": "イトッキー",
-                  "power": 615901205,
+                  "power": 615935905,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -104697,7 +104697,7 @@
                 {
                   "rank": 1,
                   "name": "あざらし",
-                  "power": 1729464402,
+                  "power": 1730106975,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -105466,7 +105466,7 @@
                 {
                   "rank": 7,
                   "name": "oni",
-                  "power": 598606281,
+                  "power": 598624252,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -106138,7 +106138,7 @@
                 {
                   "rank": 16,
                   "name": "あおひげ",
-                  "power": 574097612,
+                  "power": 574754740,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -106172,7 +106172,7 @@
                 {
                   "rank": 17,
                   "name": "苺みるく",
-                  "power": 560013754,
+                  "power": 560019229,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -106704,7 +106704,7 @@
                 {
                   "rank": 2,
                   "name": "貫通のゆーきもち神社",
-                  "power": 977126196,
+                  "power": 977242067,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -106922,7 +106922,7 @@
                 {
                   "rank": 1,
                   "name": "天天",
-                  "power": 1568344956,
+                  "power": 1568411452,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -107524,7 +107524,7 @@
                 {
                   "rank": 1,
                   "name": "アレ",
-                  "power": 608514813,
+                  "power": 608529772,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -107794,7 +107794,7 @@
                 {
                   "rank": 9,
                   "name": "ちゃかぼ",
-                  "power": 545093738,
+                  "power": 545149093,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -108330,7 +108330,7 @@
                 {
                   "rank": 2,
                   "name": "めんへらて",
-                  "power": 509288991,
+                  "power": 513687860,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -109241,7 +109241,7 @@
                 {
                   "rank": 4,
                   "name": "cron",
-                  "power": 540327886,
+                  "power": 540370920,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -109705,7 +109705,7 @@
                 {
                   "rank": 10,
                   "name": "グミきよ",
-                  "power": 584305370,
+                  "power": 584564686,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -109805,7 +109805,7 @@
                 {
                   "rank": 1,
                   "name": "オイラ",
-                  "power": 893979831,
+                  "power": 893984151,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -109839,7 +109839,7 @@
                 {
                   "rank": 2,
                   "name": "うみみみみ",
-                  "power": 834596275,
+                  "power": 837309011,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -110059,7 +110059,7 @@
                 {
                   "rank": 10,
                   "name": "まめ",
-                  "power": 492069231,
+                  "power": 492072693,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -110205,7 +110205,7 @@
                 {
                   "rank": 1,
                   "name": "ギザった死体",
-                  "power": 1189710949,
+                  "power": 1189731045,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -110462,7 +110462,7 @@
                 {
                   "rank": 2,
                   "name": "モナキ",
-                  "power": 1015881228,
+                  "power": 1015900295,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -111500,7 +111500,7 @@
                 {
                   "rank": 5,
                   "name": "だー",
-                  "power": 640682045,
+                  "power": 640747669,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -111728,7 +111728,7 @@
                 {
                   "rank": 5,
                   "name": "ねむねこ",
-                  "power": 484180400,
+                  "power": 484185500,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -111794,7 +111794,7 @@
                 {
                   "rank": 3,
                   "name": "ZAQ",
-                  "power": 515201974,
+                  "power": 515250317,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -112034,7 +112034,7 @@
                 {
                   "rank": 2,
                   "name": "おと",
-                  "power": 491227592,
+                  "power": 491233592,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -112134,7 +112134,7 @@
                 {
                   "rank": 2,
                   "name": "なご",
-                  "power": 508633364,
+                  "power": 508683953,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -113127,7 +113127,7 @@
                 {
                   "rank": 2,
                   "name": "ポポイ",
-                  "power": 524559159,
+                  "power": 525102464,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -113375,7 +113375,7 @@
                 {
                   "rank": 8,
                   "name": "おさんぽハヤっち卍",
-                  "power": 452883822,
+                  "power": 452935723,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -113383,7 +113383,7 @@
                 {
                   "rank": 9,
                   "name": "ピョン零式",
-                  "power": 425013558,
+                  "power": 425016128,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -113810,7 +113810,7 @@
                 {
                   "rank": 4,
                   "name": "KYU",
-                  "power": 433764840,
+                  "power": 433783375,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -114073,7 +114073,7 @@
                 {
                   "rank": 4,
                   "name": "チョコちゃん",
-                  "power": 557859797,
+                  "power": 557879388,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -114273,7 +114273,7 @@
                 {
                   "rank": 2,
                   "name": "かぶ",
-                  "power": 758287373,
+                  "power": 758349382,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -115669,7 +115669,7 @@
                 {
                   "rank": 6,
                   "name": "zero ",
-                  "power": 578997984,
+                  "power": 580445971,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -116218,7 +116218,7 @@
                 {
                   "rank": 2,
                   "name": "デアール",
-                  "power": 480605039,
+                  "power": 480655007,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -116242,7 +116242,7 @@
                 {
                   "rank": 1,
                   "name": "コジ",
-                  "power": 418123284,
+                  "power": 418148222,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -116290,7 +116290,7 @@
                 {
                   "rank": 1,
                   "name": "ぽこ",
-                  "power": 432486219,
+                  "power": 432842852,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -117201,7 +117201,7 @@
                 {
                   "rank": 3,
                   "name": "七ツ星",
-                  "power": 383208697,
+                  "power": 383212360,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -117470,7 +117470,7 @@
                 {
                   "rank": 2,
                   "name": "葵",
-                  "power": 648393943,
+                  "power": 659179367,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -117502,7 +117502,7 @@
                 {
                   "rank": 1,
                   "name": "おれっち",
-                  "power": 1418030079,
+                  "power": 1418050706,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -117536,7 +117536,7 @@
                 {
                   "rank": 2,
                   "name": "はるさんせん",
-                  "power": 838052003,
+                  "power": 838067905,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -117920,7 +117920,7 @@
                 {
                   "rank": 1,
                   "name": "るるん",
-                  "power": 1470822138,
+                  "power": 1471359236,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -118112,7 +118112,7 @@
                 {
                   "rank": 5,
                   "name": "【強欲の魔女】ウル",
-                  "power": 446747580,
+                  "power": 446748930,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -119730,7 +119730,7 @@
                 {
                   "rank": 7,
                   "name": "KAITO-KID",
-                  "power": 603025868,
+                  "power": 603225836,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -119772,7 +119772,7 @@
                 {
                   "rank": 9,
                   "name": "重傷手入中きしろん",
-                  "power": 512937193,
+                  "power": 512976371,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -120012,7 +120012,7 @@
                 {
                   "rank": 5,
                   "name": "今夜が山田",
-                  "power": 455793054,
+                  "power": 455794434,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -121395,7 +121395,7 @@
                 {
                   "rank": 3,
                   "name": "あか",
-                  "power": 656725027,
+                  "power": 656862314,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -121647,7 +121647,7 @@
                 {
                   "rank": 1,
                   "name": "アリステラ",
-                  "power": 720462052,
+                  "power": 751610808,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -121689,7 +121689,7 @@
                 {
                   "rank": 3,
                   "name": "⫘⫘制約と誓約⫘⫘",
-                  "power": 531542936,
+                  "power": 531651528,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -122366,15 +122366,7 @@
                 {
                   "rank": 13,
                   "name": "冷たい谷のヨルド",
-                  "power": 598194578,
-                  "role": "ギルド",
-                  "status": "unknown",
-                  "party": null
-                },
-                {
-                  "rank": 14,
-                  "name": "ロンP",
-                  "power": 487171856,
+                  "power": 598197413,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -122548,7 +122540,7 @@
                 {
                   "rank": 1,
                   "name": "KWN 3代目戦犯",
-                  "power": 1216385310,
+                  "power": 1217343245,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -122775,6 +122767,14 @@
                   "rank": 6,
                   "name": "みふみふらららんと",
                   "power": 518899022,
+                  "role": "ギルド",
+                  "status": "unknown",
+                  "party": null
+                },
+                {
+                  "rank": 7,
+                  "name": "にこ",
+                  "power": 488867663,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -123500,7 +123500,7 @@
             },
             {
               "id": "1134-142827656134",
-              "name": "TEROO小屋",
+              "name": "TERODOKI小屋",
               "rank": 13,
               "power": 12306411125,
               "members": [
@@ -123868,7 +123868,7 @@
                 {
                   "rank": 3,
                   "name": "えなち@もふねこ",
-                  "power": 544101286,
+                  "power": 544107886,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -124117,7 +124117,7 @@
                 {
                   "rank": 9,
                   "name": "それは言えない",
-                  "power": 561998654,
+                  "power": 562016389,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -124331,7 +124331,7 @@
                 {
                   "rank": 1,
                   "name": "かぁ",
-                  "power": 726455291,
+                  "power": 726472996,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -124433,7 +124433,7 @@
                 {
                   "rank": 4,
                   "name": "シオン 清",
-                  "power": 596005285,
+                  "power": 596065339,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -124904,7 +124904,7 @@
                 {
                   "rank": 1,
                   "name": "シュペルター",
-                  "power": 1094003087,
+                  "power": 1094093914,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -125182,7 +125182,7 @@
                 {
                   "rank": 5,
                   "name": "スナック✿ＫＩＴＡ",
-                  "power": 709371811,
+                  "power": 709390656,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -125542,7 +125542,7 @@
                 {
                   "rank": 4,
                   "name": "★よしにょん",
-                  "power": 532843606,
+                  "power": 532861312,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -125690,7 +125690,7 @@
                 {
                   "rank": 1,
                   "name": "とろける銀ちょこ",
-                  "power": 551233494,
+                  "power": 551331658,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -125772,7 +125772,7 @@
                 {
                   "rank": 1,
                   "name": "♡バニーポヨラゴン♡",
-                  "power": 709778117,
+                  "power": 709797006,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -126003,7 +126003,7 @@
                 {
                   "rank": 7,
                   "name": "ドバドバ太郎",
-                  "power": 515846306,
+                  "power": 515926015,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -126523,7 +126523,7 @@
                 {
                   "rank": 4,
                   "name": "名無しの劣等者",
-                  "power": 623355441,
+                  "power": 623858348,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -126906,37 +126906,11 @@
                 },
                 {
                   "rank": 3,
-                  "name": "つなかん",
+                  "name": "赤いつなかん",
                   "power": 909801996,
                   "role": "ギルド",
                   "status": "unknown",
-                  "party": [
-                    {
-                      "name": "制服Ａ.Ａ.",
-                      "attribute": "天",
-                      "level": 654
-                    },
-                    {
-                      "name": "ルサールカ",
-                      "attribute": "天",
-                      "level": 654
-                    },
-                    {
-                      "name": "冬ステラ",
-                      "attribute": "翠",
-                      "level": 654
-                    },
-                    {
-                      "name": "宝物ケルベロス",
-                      "attribute": "冥",
-                      "level": 654
-                    },
-                    {
-                      "name": "アーティ",
-                      "attribute": "紅",
-                      "level": 654
-                    }
-                  ]
+                  "party": null
                 },
                 {
                   "rank": 4,
@@ -127077,7 +127051,7 @@
                 {
                   "rank": 8,
                   "name": "激優大聖母まあちゃん",
-                  "power": 580368339,
+                  "power": 580371900,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -128170,7 +128144,7 @@
                 {
                   "rank": 2,
                   "name": "パイオニアァｧ",
-                  "power": 754366794,
+                  "power": 755255159,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -128638,7 +128612,7 @@
                 {
                   "rank": 1,
                   "name": "かっきー",
-                  "power": 497638956,
+                  "power": 497989943,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -128711,7 +128685,7 @@
               "members": [
                 {
                   "rank": 1,
-                  "name": "アリたまのmaco",
+                  "name": "アリたまmacoyn",
                   "power": 526438102,
                   "role": "ギルド",
                   "status": "unknown",
@@ -128729,14 +128703,6 @@
                   "rank": 1,
                   "name": "蒼天",
                   "power": 542574864,
-                  "role": "ギルド",
-                  "status": "unknown",
-                  "party": null
-                },
-                {
-                  "rank": 2,
-                  "name": "ファーザーテレサ",
-                  "power": 434799465,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -128888,7 +128854,7 @@
                 {
                   "rank": 4,
                   "name": "AKIHICO",
-                  "power": 587789240,
+                  "power": 588177720,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -129032,7 +128998,7 @@
                 {
                   "rank": 9,
                   "name": "伊藤あまジ",
-                  "power": 458022710,
+                  "power": 458075708,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -129166,7 +129132,7 @@
                 {
                   "rank": 3,
                   "name": "いいちこ",
-                  "power": 645542606,
+                  "power": 647370341,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -129537,7 +129503,7 @@
                 {
                   "rank": 2,
                   "name": "えるる",
-                  "power": 397188264,
+                  "power": 397194564,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -129840,7 +129806,7 @@
                 {
                   "rank": 5,
                   "name": "ハマ",
-                  "power": 528822609,
+                  "power": 528915127,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -129916,7 +129882,7 @@
                 {
                   "rank": 8,
                   "name": "ゆみちか",
-                  "power": 391710463,
+                  "power": 400736163,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -130140,7 +130106,7 @@
                 {
                   "rank": 3,
                   "name": "playうさぎ",
-                  "power": 450170677,
+                  "power": 450177175,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -130282,7 +130248,7 @@
                 {
                   "rank": 1,
                   "name": "らむたら",
-                  "power": 342992204,
+                  "power": 343318998,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -130461,7 +130427,7 @@
                 {
                   "rank": 5,
                   "name": "ひよこのねむいᐝ",
-                  "power": 316260832,
+                  "power": 317027399,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -130627,7 +130593,7 @@
                 {
                   "rank": 4,
                   "name": "なべぞー",
-                  "power": 666463373,
+                  "power": 673121549,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -130759,7 +130725,7 @@
                 {
                   "rank": 2,
                   "name": "†暁月†",
-                  "power": 472121743,
+                  "power": 472174087,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -130801,7 +130767,7 @@
                 {
                   "rank": 4,
                   "name": "ずわい",
-                  "power": 413175001,
+                  "power": 413685270,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -130941,7 +130907,7 @@
                 {
                   "rank": 5,
                   "name": "ひー",
-                  "power": 395755092,
+                  "power": 398114621,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -131214,7 +131180,7 @@
                 {
                   "rank": 3,
                   "name": "Liz",
-                  "power": 475379352,
+                  "power": 475397960,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -131512,7 +131478,7 @@
                 {
                   "rank": 1,
                   "name": "莎*´︶`*菜",
-                  "power": 521876860,
+                  "power": 525629620,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -131656,7 +131622,7 @@
                 {
                   "rank": 1,
                   "name": "ねこ",
-                  "power": 377776946,
+                  "power": 378250185,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -131838,7 +131804,7 @@
                 {
                   "rank": 3,
                   "name": "グラコロOG3",
-                  "power": 736161627,
+                  "power": 736180178,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -131986,7 +131952,7 @@
                 {
                   "rank": 1,
                   "name": "まみむ",
-                  "power": 344148625,
+                  "power": 344604786,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -132127,7 +132093,7 @@
                 {
                   "rank": 6,
                   "name": "ほんまぐろ",
-                  "power": 467734784,
+                  "power": 468079655,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -132217,7 +132183,7 @@
                 {
                   "rank": 1,
                   "name": "ワタル",
-                  "power": 624503293,
+                  "power": 624553600,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -133230,7 +133196,7 @@
                 {
                   "rank": 9,
                   "name": "しゅん",
-                  "power": 408131767,
+                  "power": 408146716,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -134048,7 +134014,7 @@
                 {
                   "rank": 4,
                   "name": "らふぃおら",
-                  "power": 655795871,
+                  "power": 655939006,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -134284,7 +134250,7 @@
                 {
                   "rank": 4,
                   "name": "こうじ",
-                  "power": 407492968,
+                  "power": 408237357,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -134524,7 +134490,7 @@
                 {
                   "rank": 1,
                   "name": "ヒサシ",
-                  "power": 619213587,
+                  "power": 619214287,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -135181,7 +135147,7 @@
                 {
                   "rank": 8,
                   "name": "かとる",
-                  "power": 380142014,
+                  "power": 381549608,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -135271,7 +135237,7 @@
                 {
                   "rank": 3,
                   "name": "sino",
-                  "power": 411421186,
+                  "power": 411541034,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -135427,7 +135393,7 @@
                 {
                   "rank": 1,
                   "name": "オワリビーフ",
-                  "power": 320178377,
+                  "power": 332068690,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -135720,7 +135686,7 @@
                 {
                   "rank": 6,
                   "name": "MarkN",
-                  "power": 586304273,
+                  "power": 586322956,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -135846,7 +135812,7 @@
                 {
                   "rank": 12,
                   "name": "マスク",
-                  "power": 474098149,
+                  "power": 474116834,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -135996,7 +135962,7 @@
                 {
                   "rank": 4,
                   "name": "みっつ",
-                  "power": 539105155,
+                  "power": 539122333,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -136190,7 +136156,7 @@
                 {
                   "rank": 7,
                   "name": "uuuuuchan",
-                  "power": 434374704,
+                  "power": 434767698,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -136471,7 +136437,7 @@
                 {
                   "rank": 1,
                   "name": "FRYF",
-                  "power": 3013974977,
+                  "power": 3022023671,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -136773,7 +136739,7 @@
                 {
                   "rank": 5,
                   "name": "オシャン",
-                  "power": 443025584,
+                  "power": 443044255,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -136839,7 +136805,7 @@
                 {
                   "rank": 10,
                   "name": "すんぴ",
-                  "power": 376110243,
+                  "power": 376238873,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -137690,7 +137656,7 @@
                 {
                   "rank": 3,
                   "name": "れい",
-                  "power": 790246304,
+                  "power": 790819566,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -137758,7 +137724,7 @@
                 {
                   "rank": 5,
                   "name": "あーにゃ☆",
-                  "power": 638329443,
+                  "power": 638344932,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -137932,7 +137898,7 @@
                 {
                   "rank": 4,
                   "name": "シグナル",
-                  "power": 535027936,
+                  "power": 535079673,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -138769,7 +138735,7 @@
                 {
                   "rank": 1,
                   "name": "ミム",
-                  "power": 1523330233,
+                  "power": 1523345499,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -138989,7 +138955,7 @@
                 {
                   "rank": 9,
                   "name": "響",
-                  "power": 412383770,
+                  "power": 412892902,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -139077,7 +139043,7 @@
                 {
                   "rank": 1,
                   "name": "リンGOD",
-                  "power": 383880262,
+                  "power": 383926852,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -139305,7 +139271,7 @@
                 {
                   "rank": 3,
                   "name": "lucky",
-                  "power": 985453327,
+                  "power": 986523175,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -139555,7 +139521,7 @@
                 {
                   "rank": 1,
                   "name": "イチ",
-                  "power": 444117050,
+                  "power": 444258143,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -139579,7 +139545,7 @@
                 {
                   "rank": 4,
                   "name": "ｏｍａｔｓｕノ",
-                  "power": 404563811,
+                  "power": 404566061,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -140208,7 +140174,7 @@
                 {
                   "rank": 6,
                   "name": "金色の英雄王",
-                  "power": 602782142,
+                  "power": 603309668,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -140600,7 +140566,7 @@
                 {
                   "rank": 2,
                   "name": "toochi",
-                  "power": 920420791,
+                  "power": 920440005,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -141016,7 +140982,7 @@
                 {
                   "rank": 4,
                   "name": "悪兎",
-                  "power": 462900334,
+                  "power": 462915045,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -141090,7 +141056,7 @@
                 {
                   "rank": 10,
                   "name": "へもっちゅりん",
-                  "power": 333269403,
+                  "power": 333288128,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -141984,7 +141950,7 @@
                 {
                   "rank": 1,
                   "name": "ka2011",
-                  "power": 1009019111,
+                  "power": 1010031733,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -142443,7 +142409,7 @@
                 {
                   "rank": 1,
                   "name": "まゆち",
-                  "power": 355600077,
+                  "power": 355845904,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -142858,7 +142824,7 @@
                 {
                   "rank": 5,
                   "name": "Noice",
-                  "power": 551227056,
+                  "power": 551314861,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -142960,7 +142926,7 @@
                 {
                   "rank": 8,
                   "name": "テオ",
-                  "power": 438677364,
+                  "power": 439040079,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -143010,7 +142976,7 @@
                 {
                   "rank": 11,
                   "name": "たまゆら",
-                  "power": 278364527,
+                  "power": 278382892,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -143026,7 +142992,7 @@
                 {
                   "rank": 1,
                   "name": "紗々",
-                  "power": 631484654,
+                  "power": 636477069,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -143583,7 +143549,7 @@
                 {
                   "rank": 11,
                   "name": "まるちゃん",
-                  "power": 320721691,
+                  "power": 320739756,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -143789,7 +143755,7 @@
                 {
                   "rank": 1,
                   "name": "ねむ(藍玉)",
-                  "power": 1017966776,
+                  "power": 1017982502,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -144031,7 +143997,7 @@
                 {
                   "rank": 2,
                   "name": "ユアメイ",
-                  "power": 379930346,
+                  "power": 380105988,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -144337,17 +144303,17 @@
                 },
                 {
                   "rank": 4,
-                  "name": "天使長※田植エル",
-                  "power": 361963126,
-                  "role": "ギルドマスター",
+                  "name": "ゆー",
+                  "power": 366476309,
+                  "role": "ギルド",
                   "status": "unknown",
                   "party": null
                 },
                 {
                   "rank": 5,
-                  "name": "ゆー",
-                  "power": 361298927,
-                  "role": "ギルド",
+                  "name": "天使長※田植エル",
+                  "power": 361963126,
+                  "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
                 },
@@ -144370,7 +144336,7 @@
                 {
                   "rank": 8,
                   "name": "地雷系天使ミレスト",
-                  "power": 291017180,
+                  "power": 291036040,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -144730,7 +144696,7 @@
                 {
                   "rank": 3,
                   "name": "yagidesken",
-                  "power": 502129557,
+                  "power": 502359868,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -144772,7 +144738,7 @@
                 {
                   "rank": 5,
                   "name": "スローライフ",
-                  "power": 381103901,
+                  "power": 385580390,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -144788,7 +144754,7 @@
                 {
                   "rank": 7,
                   "name": "ユーキʕ•ᴥ•ʔ",
-                  "power": 246644540,
+                  "power": 246662693,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -144892,7 +144858,7 @@
                 {
                   "rank": 2,
                   "name": "珍ギス・ア・ハーンⅡ",
-                  "power": 419231875,
+                  "power": 419233135,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -144900,7 +144866,7 @@
                 {
                   "rank": 3,
                   "name": "御座敷",
-                  "power": 218939486,
+                  "power": 219541014,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -145305,7 +145271,7 @@
                 {
                   "rank": 7,
                   "name": "༒ぽぎょ༒",
-                  "power": 348018242,
+                  "power": 348021242,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -145529,7 +145495,7 @@
                 {
                   "rank": 10,
                   "name": "た",
-                  "power": 319808338,
+                  "power": 320381187,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -145537,7 +145503,7 @@
                 {
                   "rank": 11,
                   "name": "冬眠（・(ｪ)・）",
-                  "power": 313649292,
+                  "power": 314137253,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -145545,7 +145511,7 @@
                 {
                   "rank": 12,
                   "name": "ピッコロ大魔王",
-                  "power": 308086693,
+                  "power": 308105672,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -145693,7 +145659,7 @@
                 {
                   "rank": 7,
                   "name": "Nyankoke",
-                  "power": 281018465,
+                  "power": 281069600,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -145725,7 +145691,7 @@
                 {
                   "rank": 2,
                   "name": "至天の魔女✿アーシェ",
-                  "power": 325505993,
+                  "power": 326436548,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -145755,7 +145721,7 @@
                 {
                   "rank": 1,
                   "name": "マートン",
-                  "power": 276951108,
+                  "power": 277002313,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -145830,7 +145796,7 @@
                 {
                   "rank": 1,
                   "name": "雪色",
-                  "power": 1226524298,
+                  "power": 1226543348,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -146266,7 +146232,7 @@
                 {
                   "rank": 11,
                   "name": "カズちん",
-                  "power": 284233780,
+                  "power": 284249510,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -146432,7 +146398,7 @@
                 {
                   "rank": 1,
                   "name": "りろ*",
-                  "power": 723713843,
+                  "power": 724003078,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -146892,7 +146858,7 @@
                 {
                   "rank": 2,
                   "name": "タマ",
-                  "power": 437947809,
+                  "power": 438053070,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -147080,7 +147046,7 @@
                 {
                   "rank": 7,
                   "name": "テヘ",
-                  "power": 259923478,
+                  "power": 259941630,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -147252,7 +147218,7 @@
                 {
                   "rank": 2,
                   "name": "のえにゃん",
-                  "power": 257006458,
+                  "power": 258488135,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -147510,7 +147476,7 @@
                 {
                   "rank": 6,
                   "name": "とろねん",
-                  "power": 274561912,
+                  "power": 275780540,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -147534,7 +147500,7 @@
                 {
                   "rank": 9,
                   "name": "黄ばみ戦隊隊長ますお",
-                  "power": 200355109,
+                  "power": 200356417,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -147656,7 +147622,7 @@
                 {
                   "rank": 4,
                   "name": "剣聖くん",
-                  "power": 221045318,
+                  "power": 221243775,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -147688,7 +147654,7 @@
                 {
                   "rank": 1,
                   "name": "もも",
-                  "power": 681584099,
+                  "power": 683873371,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": [
@@ -147966,7 +147932,7 @@
                 {
                   "rank": 2,
                   "name": "123456",
-                  "power": 203502563,
+                  "power": 203561971,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -148461,7 +148427,7 @@
                 {
                   "rank": 6,
                   "name": "ハル",
-                  "power": 331058635,
+                  "power": 331075907,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -148689,7 +148655,7 @@
                 {
                   "rank": 1,
                   "name": "のりのつくだにぃ",
-                  "power": 410631554,
+                  "power": 410960588,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -149134,7 +149100,7 @@
                 {
                   "rank": 6,
                   "name": "しゅーじ",
-                  "power": 239531318,
+                  "power": 239578940,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -149294,7 +149260,7 @@
                 {
                   "rank": 5,
                   "name": "repvlshn",
-                  "power": 258535115,
+                  "power": 262794001,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -149384,7 +149350,7 @@
                 {
                   "rank": 1,
                   "name": "御津闇慈",
-                  "power": 973926284,
+                  "power": 973981945,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -149706,7 +149672,7 @@
                 {
                   "rank": 4,
                   "name": "GO",
-                  "power": 530799917,
+                  "power": 530890597,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -149774,7 +149740,7 @@
                 {
                   "rank": 6,
                   "name": "ジョウ",
-                  "power": 285676789,
+                  "power": 286479859,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -149790,7 +149756,7 @@
                 {
                   "rank": 8,
                   "name": "きりとりせん",
-                  "power": 244908922,
+                  "power": 244926705,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -149988,7 +149954,7 @@
                 {
                   "rank": 1,
                   "name": "ないる",
-                  "power": 421941785,
+                  "power": 421956283,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -150019,16 +149985,16 @@
                 },
                 {
                   "rank": 5,
-                  "name": "りおん",
-                  "power": 285001818,
+                  "name": "レイ",
+                  "power": 285909022,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
                 },
                 {
                   "rank": 6,
-                  "name": "レイ",
-                  "power": 277219068,
+                  "name": "りおん",
+                  "power": 285051227,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -150092,7 +150058,7 @@
                 {
                   "rank": 1,
                   "name": "ひろのすけ",
-                  "power": 501407260,
+                  "power": 501408130,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -150460,7 +150426,7 @@
                 {
                   "rank": 9,
                   "name": "テン",
-                  "power": 279488281,
+                  "power": 280048681,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -150476,7 +150442,7 @@
                 {
                   "rank": 11,
                   "name": "ライム",
-                  "power": 246802438,
+                  "power": 263238560,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -150582,7 +150548,7 @@
                 {
                   "rank": 8,
                   "name": "神楽坂 風騎",
-                  "power": 196041479,
+                  "power": 196444271,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -150790,7 +150756,7 @@
                 {
                   "rank": 3,
                   "name": "朝眼鏡",
-                  "power": 212040290,
+                  "power": 212137339,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -150932,7 +150898,7 @@
                 {
                   "rank": 3,
                   "name": "セレナ",
-                  "power": 527130048,
+                  "power": 535070803,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -151508,7 +151474,7 @@
                 {
                   "rank": 2,
                   "name": "とれらんと",
-                  "power": 402986908,
+                  "power": 403040901,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -151548,7 +151514,7 @@
                 {
                   "rank": 1,
                   "name": "リレシア",
-                  "power": 469457832,
+                  "power": 474407304,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -151834,7 +151800,7 @@
                 {
                   "rank": 3,
                   "name": "虚無のじゃっくIX",
-                  "power": 442247257,
+                  "power": 442265952,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -152158,7 +152124,7 @@
                 {
                   "rank": 4,
                   "name": "フォス",
-                  "power": 480749944,
+                  "power": 481742387,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -152284,7 +152250,7 @@
                 {
                   "rank": 4,
                   "name": "コンソメ丸",
-                  "power": 317751891,
+                  "power": 319454967,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -152349,7 +152315,7 @@
                 {
                   "rank": 3,
                   "name": "Re:nebula",
-                  "power": 282341485,
+                  "power": 282492520,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -152365,7 +152331,7 @@
                 {
                   "rank": 5,
                   "name": "和音",
-                  "power": 248079847,
+                  "power": 248098501,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -152447,7 +152413,7 @@
                 {
                   "rank": 3,
                   "name": "けんぴす★",
-                  "power": 298677281,
+                  "power": 298885291,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -152456,14 +152422,6 @@
                   "rank": 4,
                   "name": "ほむらちゃん",
                   "power": 260422137,
-                  "role": "ギルド",
-                  "status": "unknown",
-                  "party": null
-                },
-                {
-                  "rank": 5,
-                  "name": "勝つ",
-                  "power": 244843529,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -152486,7 +152444,7 @@
                 {
                   "rank": 1,
                   "name": "さくら",
-                  "power": 548899017,
+                  "power": 548917551,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -152516,6 +152474,14 @@
                       "level": 491
                     }
                   ]
+                },
+                {
+                  "rank": 2,
+                  "name": "神寂",
+                  "power": 247612723,
+                  "role": "ギルド",
+                  "status": "unknown",
+                  "party": null
                 }
               ]
             },
@@ -152708,7 +152674,7 @@
                 {
                   "rank": 6,
                   "name": "てとらいす",
-                  "power": 378935317,
+                  "power": 379012560,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -152772,7 +152738,7 @@
                 {
                   "rank": 14,
                   "name": "ポコ太まご",
-                  "power": 261834278,
+                  "power": 261835178,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -153128,7 +153094,7 @@
                 {
                   "rank": 2,
                   "name": "ハルオ",
-                  "power": 260833224,
+                  "power": 261175421,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -153220,7 +153186,7 @@
                 {
                   "rank": 1,
                   "name": "yuki",
-                  "power": 710302691,
+                  "power": 716204444,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -153288,7 +153254,7 @@
                 {
                   "rank": 3,
                   "name": "なおちん",
-                  "power": 481202254,
+                  "power": 483091076,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -153337,14 +153303,6 @@
                 },
                 {
                   "rank": 6,
-                  "name": "風助14",
-                  "power": 337316294,
-                  "role": "ギルド",
-                  "status": "unknown",
-                  "party": null
-                },
-                {
-                  "rank": 7,
                   "name": "アテン・ショーンDX",
                   "power": 321652154,
                   "role": "ギルド",
@@ -153352,7 +153310,7 @@
                   "party": null
                 },
                 {
-                  "rank": 8,
+                  "rank": 7,
                   "name": "もきゃ",
                   "power": 274014864,
                   "role": "ギルド",
@@ -153360,7 +153318,7 @@
                   "party": null
                 },
                 {
-                  "rank": 9,
+                  "rank": 8,
                   "name": "NAO",
                   "power": 246103523,
                   "role": "ギルド",
@@ -153368,7 +153326,7 @@
                   "party": null
                 },
                 {
-                  "rank": 10,
+                  "rank": 9,
                   "name": "はりまる4さい",
                   "power": 242771502,
                   "role": "ギルド",
@@ -153376,7 +153334,7 @@
                   "party": null
                 },
                 {
-                  "rank": 11,
+                  "rank": 10,
                   "name": "シラフジ",
                   "power": 235378830,
                   "role": "ギルド",
@@ -153384,23 +153342,23 @@
                   "party": null
                 },
                 {
-                  "rank": 12,
+                  "rank": 11,
                   "name": "【豊潤】オリアス",
-                  "power": 234268016,
+                  "power": 234268856,
+                  "role": "ギルド",
+                  "status": "unknown",
+                  "party": null
+                },
+                {
+                  "rank": 12,
+                  "name": "みすち",
+                  "power": 219256615,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
                 },
                 {
                   "rank": 13,
-                  "name": "みすち",
-                  "power": 219203912,
-                  "role": "ギルド",
-                  "status": "unknown",
-                  "party": null
-                },
-                {
-                  "rank": 14,
                   "name": "北の放浪者",
                   "power": 207071261,
                   "role": "ギルド",
@@ -153568,7 +153526,7 @@
                 {
                   "rank": 10,
                   "name": "ターン",
-                  "power": 233863963,
+                  "power": 234219445,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -153634,7 +153592,7 @@
                 {
                   "rank": 2,
                   "name": "なゅ",
-                  "power": 378880366,
+                  "power": 380817527,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -153690,7 +153648,7 @@
                 {
                   "rank": 3,
                   "name": "ぽ",
-                  "power": 222679400,
+                  "power": 222722567,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -153768,7 +153726,7 @@
                 {
                   "rank": 1,
                   "name": "mugon",
-                  "power": 314785287,
+                  "power": 314793927,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -153800,7 +153758,7 @@
                 {
                   "rank": 1,
                   "name": "　　　",
-                  "power": 245303166,
+                  "power": 245832252,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -153978,7 +153936,7 @@
                 {
                   "rank": 5,
                   "name": "めめすけ",
-                  "power": 530783908,
+                  "power": 530809591,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -154286,7 +154244,7 @@
                 {
                   "rank": 3,
                   "name": "ちろ5号機",
-                  "power": 374067899,
+                  "power": 374071109,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -154294,7 +154252,7 @@
                 {
                   "rank": 4,
                   "name": "とり",
-                  "power": 356861185,
+                  "power": 356925051,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -154342,7 +154300,7 @@
                 {
                   "rank": 1,
                   "name": "haru",
-                  "power": 454574909,
+                  "power": 454593652,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -154464,7 +154422,7 @@
                 {
                   "rank": 1,
                   "name": "赤面WAITEIⅡ",
-                  "power": 629960923,
+                  "power": 648226084,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -154498,7 +154456,7 @@
                 {
                   "rank": 2,
                   "name": "山葵のりこ",
-                  "power": 291608056,
+                  "power": 291626385,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -154871,7 +154829,7 @@
                 {
                   "rank": 4,
                   "name": "ゴリラ帝国モコモコ",
-                  "power": 345564842,
+                  "power": 345678568,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -154951,7 +154909,7 @@
                 {
                   "rank": 3,
                   "name": "チョロンピー",
-                  "power": 353974283,
+                  "power": 353990878,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -155135,7 +155093,7 @@
                 {
                   "rank": 1,
                   "name": "きるる",
-                  "power": 281269823,
+                  "power": 281543601,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -155151,7 +155109,7 @@
                 {
                   "rank": 3,
                   "name": "正月は飯寿司派",
-                  "power": 256011117,
+                  "power": 256328697,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -155343,7 +155301,7 @@
                 {
                   "rank": 5,
                   "name": "ゆこ",
-                  "power": 485049886,
+                  "power": 485053636,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -155515,7 +155473,7 @@
                 {
                   "rank": 4,
                   "name": "GUCCI",
-                  "power": 203125552,
+                  "power": 203143322,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -155955,7 +155913,7 @@
                 {
                   "rank": 5,
                   "name": "かぇるさん",
-                  "power": 233185991,
+                  "power": 233205235,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -156011,7 +155969,7 @@
                 {
                   "rank": 3,
                   "name": "カルーアちゃん",
-                  "power": 228138456,
+                  "power": 228156462,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -156027,7 +155985,7 @@
                 {
                   "rank": 5,
                   "name": "らいち",
-                  "power": 201778175,
+                  "power": 202038557,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -156051,7 +156009,7 @@
                 {
                   "rank": 2,
                   "name": "♡たなめろ♡",
-                  "power": 195570887,
+                  "power": 195688173,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -156248,7 +156206,7 @@
                 {
                   "rank": 2,
                   "name": "毒林檎",
-                  "power": 261327887,
+                  "power": 262569243,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -156311,16 +156269,16 @@
                 },
                 {
                   "rank": 10,
-                  "name": "もか",
-                  "power": 183068254,
+                  "name": "はむちん",
+                  "power": 183669861,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
                 },
                 {
                   "rank": 11,
-                  "name": "はむちん",
-                  "power": 181161167,
+                  "name": "もか",
+                  "power": 183068254,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -156344,7 +156302,7 @@
                 {
                   "rank": 1,
                   "name": "ぽわそ",
-                  "power": 340041154,
+                  "power": 340272227,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -156384,7 +156342,7 @@
                 {
                   "rank": 6,
                   "name": "らいむ",
-                  "power": 170528519,
+                  "power": 183533302,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -156538,7 +156496,7 @@
                 {
                   "rank": 1,
                   "name": "赤い水性",
-                  "power": 300418241,
+                  "power": 310181609,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -156665,7 +156623,7 @@
                 {
                   "rank": 1,
                   "name": "れな子",
-                  "power": 223804252,
+                  "power": 224575785,
                   "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
@@ -156688,7 +156646,7 @@
                 {
                   "rank": 1,
                   "name": "nanaow",
-                  "power": 177381115,
+                  "power": 177398442,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -156921,7 +156879,7 @@
                 {
                   "rank": 5,
                   "name": "シンクレア",
-                  "power": 172366895,
+                  "power": 172767433,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -156937,7 +156895,7 @@
                 {
                   "rank": 1,
                   "name": "カルシファー",
-                  "power": 442094274,
+                  "power": 442110917,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -156953,7 +156911,7 @@
                 {
                   "rank": 3,
                   "name": "アシタカ",
-                  "power": 223347821,
+                  "power": 227531655,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -156986,7 +156944,7 @@
                   "rank": 1,
                   "name": "ななし",
                   "power": 268163697,
-                  "role": "ギルドマスター",
+                  "role": "ギルド",
                   "status": "unknown",
                   "party": null
                 },
@@ -156994,7 +156952,7 @@
                   "rank": 2,
                   "name": "もっち米",
                   "power": 215926541,
-                  "role": "ギルド",
+                  "role": "ギルドマスター",
                   "status": "unknown",
                   "party": null
                 },
@@ -157057,7 +157015,7 @@
                 {
                   "rank": 1,
                   "name": "かやあ",
-                  "power": 212310577,
+                  "power": 212328671,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157113,7 +157071,7 @@
                 {
                   "rank": 4,
                   "name": "ゆめち",
-                  "power": 165652750,
+                  "power": 168619631,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157192,7 +157150,7 @@
                 {
                   "rank": 1,
                   "name": "b地区",
-                  "power": 283431434,
+                  "power": 283541043,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157273,7 +157231,7 @@
                 {
                   "rank": 1,
                   "name": "ファシ",
-                  "power": 316421257,
+                  "power": 316802364,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157345,7 +157303,7 @@
                 {
                   "rank": 3,
                   "name": "ひらり",
-                  "power": 139639053,
+                  "power": 147743042,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157427,7 +157385,7 @@
                 {
                   "rank": 4,
                   "name": "おネギﾓﾆ",
-                  "power": 149335484,
+                  "power": 150560500,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157435,7 +157393,7 @@
                 {
                   "rank": 5,
                   "name": "白織",
-                  "power": 143549720,
+                  "power": 143567253,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157507,7 +157465,7 @@
                 {
                   "rank": 1,
                   "name": "うみ",
-                  "power": 195124813,
+                  "power": 195142748,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157619,7 +157577,7 @@
                 {
                   "rank": 2,
                   "name": "amane",
-                  "power": 213220775,
+                  "power": 213235863,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157723,7 +157681,7 @@
                 {
                   "rank": 1,
                   "name": "ちきちきてん",
-                  "power": 170957680,
+                  "power": 171142289,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157745,7 +157703,7 @@
                 {
                   "rank": 1,
                   "name": "みやびん",
-                  "power": 450806900,
+                  "power": 450844133,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": [
@@ -157803,7 +157761,7 @@
                 {
                   "rank": 5,
                   "name": "紅cafe",
-                  "power": 195988177,
+                  "power": 196862038,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157899,7 +157857,7 @@
                 {
                   "rank": 2,
                   "name": "ars",
-                  "power": 303176200,
+                  "power": 305263609,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157963,7 +157921,7 @@
                 {
                   "rank": 10,
                   "name": "最弱歩兵",
-                  "power": 131665662,
+                  "power": 131673732,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
@@ -157987,7 +157945,7 @@
                 {
                   "rank": 2,
                   "name": "ぽん",
-                  "power": 288155919,
+                  "power": 288160332,
                   "role": "ギルド",
                   "status": "unknown",
                   "party": null
