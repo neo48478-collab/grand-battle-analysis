@@ -52,7 +52,7 @@ async function collectGroup(){
 }
 await Promise.all([collectGroup(),collectGroup()])
 groups.sort((a,b)=>Number(a.worlds[0].label.slice(1))-Number(b.worlds[0].label.slice(1)))
-const data={schemaVersion:2,source:'authorized-upstream-api',updatedAt:powerAt,rankingDate:ranking.date,groups}
+const data={schemaVersion:2,collectedAt:new Date().toISOString(),source:'authorized-upstream-api',updatedAt:powerAt,rankingDate:ranking.date,colors:palette,groups}
 checkSnapshot(data,old)
 const members=groups.flatMap(g=>g.worlds).flatMap(w=>w.guilds).flatMap(g=>g.members)
 if(members.length<ranking.rows.length/2) throw Error('Roster coverage dropped unexpectedly')

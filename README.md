@@ -1,48 +1,18 @@
 # グランドバトル用戦力分析
 
-JPサーバーのグループ、4ワールド、ギルド戦力ランキング、ギルド内メンバー戦力を確認するモバイル向けWebアプリです。レジェンドリーグ編成は、取得できたプレイヤーについて5体のチップで表示します。
+[公開版を開く](https://neo48478-collab.github.io/grand-battle-analysis/) ／ 使い方・注意事項は画面下の「？ ヘルプ」を参照してください。非公式の日本ワールド向けツールです。
 
-## 起動
+## データと運用
 
-```bash
-npm install
-npm run dev
-```
+- [MM Tools](https://yassy0413.github.io/mm-tools/) の参照する全地域の戦力上位1万位表から日本分を抽出します。各ワールド上位50人に限定せず、グループ内総戦力48位までのギルドに照合できた人数を表示します。日本だけの上位1万名ではありません。
+- [Maintenance Mori](https://mentemori.icu/) のグループ・ギルド・プレイヤーの公開情報を利用。名前とワールドで一意に照合できる場合に所属・戦力を更新します。レジェンドはグループ別の編成をIDで照合し、代替のバトル編成とは区別します。順位表の基準日、戦力と編成の更新日時は別です。
+- GitHub Actions の Update upstream data が日本時間 00:15、06:15、12:15、18:15 に実行予定。実行や公開に遅れが生じることがあります。欠落や時刻の逆行などを検知した場合は更新を中止します。成功後に Deploy to GitHub Pages で再公開します。提供元の更新頻度とは別です。
+- ブラウザーからホーム画面に追加したAndroid版はWeb版と共通です。iPhoneはWeb版を使用してください。テスト用APKは画面を内蔵し、起動時に公開データを確認します。画面の変更には新しいAPKが必要です。
 
-本番ビルドは `npm run build` です。デスクトップの「グランドバトル用戦力分析（ローカル）」ショートカットからも起動できます。
+## 開発
 
-## 実データ取得
+Node.js 24 で `npm ci` → `npm test` → `npm run dev`。全件取得は `npm run collect`、公開用は `npm run build`。Androidは `npm run android:sync` の後、Android SDKとJava 21でビルドします。
 
-`collector/index.mjs` が、運営確認済みの上流APIから次のデータを取得します。
+## 変更履歴
 
-- グループ・ワールド対応: `wgroups` / `worlds`
-- ギルド戦力: `{worldId}/guild_ranking/latest`
-- メンバー戦力: `{worldId}/player_ranking/latest`
-- レジェンドリーグ編成: 元システムが参照する公開CSV
-
-ローカルで実行する場合:
-
-```powershell
-$env:MM_UPSTREAM_API_BASE = 'https://api.mentemori.icu'
-$env:MM_LEGEND_LEAGUE_CSV_URL = 'https://docs.google.com/spreadsheets/d/15bxBeoWfO4R1b1u5OlohpwCsZLmWEUOaXwrsT9h0eYg/export?format=csv&gid=0'
-$env:MM_REGION = 'jp'
-npm run collect
-npm run build
-```
-
-取得結果は `public/data/latest.json` に保存され、画面はこのスナップショットだけを読み込みます。APIの認証情報はブラウザーへ渡しません。
-
-## 自動更新
-
-`.github/workflows/update-upstream-data.yml` が毎時、日本時間の00分に実行され、最新スナップショットをコミットします。GitHub Pagesのデプロイは `deploy-pages.yml` が担当します。
-
-## Android版
-
-Android版は Capacitor で構成しています。画面はAPK内に同梱し、起動時に公開中の `data/latest.json` を取得するため、Web版と同じ毎時更新データを表示します。通信できない場合は、APK内に同梱した直近データを表示します。
-
-```bash
-npm run android:sync
-npm run android:open
-```
-
-GitHub Actionsの `Build Android APK` は、Android関連の変更が `main` に反映されたときにデバッグAPKを生成します。成果物名は `grand-battle-analysis-android` です。
+- 2027-01-02 v2.0.0：配色とギルド別人数、上位1万位表、編成の区別、更新日時・1日4回の収集、Android追加案内を改訂。

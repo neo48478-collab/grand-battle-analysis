@@ -3,8 +3,8 @@ name: Update upstream data
 on:
   workflow_dispatch:
   schedule:
-    # GitHub Actions uses UTC. Minute 00 UTC is also minute 00 in JST.
-    - cron: '0 * * * *'
+    # JST 00:15, 06:15, 12:15 and 18:15
+    - cron: '15 3,9,15,21 * * *'
 
 permissions:
   contents: write
@@ -19,19 +19,11 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
           cache: npm
 
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Collect authorized upstream data
-        env:
-          MM_UPSTREAM_API_BASE: https://api.mentemori.icu
-          MM_LEGEND_LEAGUE_CSV_URL: https://docs.google.com/spreadsheets/d/15bxBeoWfO4R1b1u5OlohpwCsZLmWEUOaXwrsT9h0eYg/export?format=csv&gid=0
-          MM_REGION: jp
-          MM_AUTHORIZED_UPSTREAM_URL: ${{ secrets.MM_AUTHORIZED_UPSTREAM_URL }}
-          MM_UPSTREAM_BEARER_TOKEN: ${{ secrets.MM_UPSTREAM_BEARER_TOKEN }}
+      - run: npm test
+      - name: Collect public ranking and league data
         run: npm run collect
 
       - name: Publish latest snapshot

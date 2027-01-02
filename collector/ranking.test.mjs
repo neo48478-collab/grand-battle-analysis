@@ -39,3 +39,9 @@ test('ambiguous matches never assign legend or another player’s power',()=>{
 test('partial snapshot must not overwrite valid data',()=>{
  assert.throws(()=>checkSnapshot({groups:[]}))
 })
+test('blank names never inherit data from unrelated blank profiles',()=>{
+ const empty={...ranking,rows:[{...ranking.rows[0],name:''}]}
+ const g=makeGroup({group_id:1,worlds:[1001]},empty,new Map([[1001,w]]),new Map([[1001,{player_info:[{...member,name:''}]}]]),legend,{10:'藍'},'2027-01-01')
+ assert.equal(members(g)[0].league,'battle')
+ assert.equal(members(g)[0].power,11000)
+})

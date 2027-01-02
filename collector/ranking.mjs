@@ -79,8 +79,8 @@ export function makeGroup(group,ranking,guilds,players,legend,colors,powerAt) {
     const guildNames=unique(guilds.get(id).rankings.bp,g=>g.name.trim())
     const byGuild=new Map()
     for (const row of roster) {
-      const person=names.get(row.name) && people.get(row.name)
-      const guildId=person ? person.guild_id : guildNames.get(row.guild)?.id
+      const person=row.name && names.get(row.name) && people.get(row.name)
+      const guildId=person ? person.guild_id : row.guild && guildNames.get(row.guild)?.id
       if (!guildId) continue
       const current=parties.get(String(person?.id))?.UserCharacterInfoList
       const known=current?.length===5 && current.every(ch=>ch.CharacterId && ch.Level)
@@ -88,7 +88,7 @@ export function makeGroup(group,ranking,guilds,players,legend,colors,powerAt) {
         : row.party?.map(({attribute,level})=>({attribute,level}))??null
       const key=String(guildId)
       if (!byGuild.has(key)) byGuild.set(key,[])
-      byGuild.get(key).push({name:row.name,power:person?.bp||row.power,fromRanking:!person?.bp,
+      byGuild.get(key).push({name:row.name,rankingGuild:row.guild,rankingPower:row.power,battle:known?row.party?.map(({attribute,level})=>({attribute,level})):undefined,power:person?.bp||row.power,fromRanking:!person?.bp,
         league:known?'legend':party?'battle':null,party,role:person?.guild_position===1?'ギルドマスター':'ギルド'})
     }
     const list=top.flatMap((guild,index)=>{

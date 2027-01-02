@@ -56,6 +56,26 @@ jobs:
       - name: Prepare release APK
         run: cp android/app/build/outputs/apk/debug/app-debug.apk grand-battle-analysis.apk
 
+      - name: Compare signing certificate with build 9
+        id: sign
+        shell: bash
+        run: |
+          signer=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          cert() {
+            "$signer" verify --print-certs "$1" | awk '/Signer #1 certificate SHA-256 digest:/{print $NF}'
+          }
+          current=$(cert grand-battle-analysis.apk)
+          test -n "$current"
+          note="旧版との上書き互換性は未確認です。"
+          if curl -fsSL --max-time 45 "https://github.com/${{ github.repository }}/releases/download/android-build-9/grand-battle-analysis.apk" -o "$RUNNER_TEMP/previous.apk" && previous=$(cert "$RUNNER_TEMP/previous.apk") && test -n "$previous"; then
+            if [[ "$previous" == "$current" ]]; then
+              note="テスト版9と署名が同じです。まず上書き更新をお試しください。"
+            else
+              note="テスト版9とは署名が異なります。新版のAPKに切り替える場合は旧版のアンインストールが必要です。旧版の端末内設定は消えます。"
+            fi
+          fi
+          echo "note=$note" >> "$GITHUB_OUTPUT"
+
       - name: Publish test release
         uses: softprops/action-gh-release@v2
         with:
@@ -63,6 +83,8 @@ jobs:
           name: Androidテスト版 ${{ github.run_number }}
           body: |
             グランドバトル用戦力分析 Androidテスト版です。
-            Android端末へAPKをダウンロードしてインストールしてください。
+            v2.0.0（Android専用）。
+            ${{ steps.sign.outputs.note }}
+            Web版・ブラウザーから追加した方はAPK不要です。https://neo48478-collab.github.io/grand-battle-analysis/
           prerelease: true
           files: grand-battle-analysis.apk
