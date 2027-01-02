@@ -62,12 +62,14 @@ jobs:
         run: |
           signer=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
           cert() {
-            "$signer" verify --print-certs "$1" | awk '/Signer #1 certificate SHA-256 digest:/{print $NF}'
+            local report
+            report=$("$signer" verify --print-certs "$1") || return 1
+            printf '%s\n' "$report" | awk '/^Signer .*certificate SHA-256 digest:/ {print $NF}' | sort -u
           }
+          "$signer" verify --verbose grand-battle-analysis.apk
           current=$(cert grand-battle-analysis.apk)
-          test -n "$current"
           note="旧版との上書き互換性は未確認です。"
-          if curl -fsSL --max-time 45 "https://github.com/${{ github.repository }}/releases/download/android-build-9/grand-battle-analysis.apk" -o "$RUNNER_TEMP/previous.apk" && previous=$(cert "$RUNNER_TEMP/previous.apk") && test -n "$previous"; then
+          if [[ -n "$current" ]] && curl -fsSL --max-time 45 "https://github.com/${{ github.repository }}/releases/download/android-build-9/grand-battle-analysis.apk" -o "$RUNNER_TEMP/previous.apk" && previous=$(cert "$RUNNER_TEMP/previous.apk") && test -n "$previous"; then
             if [[ "$previous" == "$current" ]]; then
               note="テスト版9と署名が同じです。まず上書き更新をお試しください。"
             else
